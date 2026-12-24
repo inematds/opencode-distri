@@ -151,7 +151,7 @@
   .tbl th{font-family:Sora;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 <style>
   .hero .wrap.hero2{grid-template-columns:1.05fr .95fr;grid-template-areas:"top f2" "bot f1";column-gap:40px;row-gap:28px;align-items:center}
   .hero2 .h-top{grid-area:top}.hero2 .h-bot{grid-area:bot}.hero2 .f1{grid-area:f1}.hero2 .f2{grid-area:f2}
@@ -210,7 +210,7 @@
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
-<span class="chip">In a nutshell</span>
+<span class="kicker chip">What this kit is for</span>
 <p><strong>Setting up an AI agent from scratch on every machine gets tiring, and each one ends up different.</strong> opencode-distri is a free kit that installs <strong>opencode</strong>, an open-source AI agent (it reads files, writes, and runs tasks for you), the same way on your computer, on a VPS (a server rented online), and on Windows. The kit allows just three engines: your <strong>ChatGPT subscription</strong>, <strong>OpenRouter</strong> (a service that provides access to hundreds of models and charges by usage), and a <strong>model on your own computer</strong>. Everything else stays locked, and the agent is blocked from reading common password and key files. It is designed to power your Telegram bots and systems. To use it, you need a computer and an AI such as Claude Code or Codex to install it with you.</p>
 </div></section>
 
@@ -285,6 +285,56 @@
 <div class="card"><h3>🚪 Unavailable for now</h3><p>Venice and abliteration.ai are two paid services specializing in uncensored models, with the most complete catalogs when used directly. They stay locked until someone enables that API, and each will get its own lock.</p></div>
 </div>
 <div class="card" style="margin-top:16px"><h3>📚 The full article</h3><p>The differences between the types, a provider table with price, privacy, and identity details, and responsible use: removing a model's lock doesn't remove the law.</p><p><a class="btn ghost" href="https://inematds.github.io/provedores-semcensura/guia/en/" rel="noopener" target="_blank">Read: uncensored AI providers</a></p></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">How much it costs</span>
+<h2>What’s free and what uses AI</h2>
+<p class="sub">The guide, the kit, and opencode are free. You choose the engine: a paid ChatGPT subscription (Plus or Pro), OpenRouter, which charges by usage, or a model on your own computer, with no usage charges. A VPS is optional and paid separately. Check the prices on the official websites.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 AI</h3><p>The AI that installs the kit with you uses up its own plan's limit. In the subscription profile, each request to the agent uses up your ChatGPT limit.</p></div>
+<div class="cu-c"><h3>⚙️ Software, no AI</h3><p>The installer, the checkup, and the locks run without calling any AI. The local model uses your machine and your electricity, with no usage charges.</p></div>
+<div class="cu-c"><h3>🔌 External service</h3><p>OpenRouter is optional and may charge by usage. It comes locked: it only runs with your key and your approval.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Step</th><th>Who does it</th><th>What it uses</th><th>Where to change the model</th></tr>
+<tr><td data-l="Step">Ask your AI to read the kit and install it with you</td><td data-l="Who does it">🧠 Claude Code or Codex</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model">the model in the open session</td></tr>
+<tr><td data-l="Step">Run the installer on Linux, on the VPS, or on Windows</td><td data-l="Who does it">⚙️ Kit installer</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Sign in with your ChatGPT account, once per machine</td><td data-l="Who does it">🙋 You</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Verify the installation with the checkup</td><td data-l="Who does it">⚙️ ocd doctor</td><td data-l="What it uses">nothing</td><td data-l="Where to change the model">no model used</td></tr>
+<tr><td data-l="Step">Use the agent through your ChatGPT subscription, which is the default</td><td data-l="Who does it">🧠 ChatGPT through opencode</td><td data-l="What it uses">your plan's limit</td><td data-l="Where to change the model"><code>OCD_MODELO_ASSINATURA</code></td></tr>
+<tr><td data-l="Step">Use the agent through OpenRouter (optional)</td><td data-l="Who does it">🔌 OpenRouter</td><td data-l="What it uses">may charge by usage</td><td data-l="Where to change the model"><code>OCD_MODELO_OPENROUTER</code></td></tr>
+<tr><td data-l="Step">Use the agent with a model on your own computer (optional)</td><td data-l="Who does it">🧠 Local model through Ollama</td><td data-l="What it uses">free</td><td data-l="Where to change the model"><code>OCD_MODELO_LOCAL</code></td></tr>
+</table></div>
+<p class="cu-n">The model variables can be kept in the <code>ocd.env</code> file, created during installation; with OpenRouter, the cost depends on the model you choose and the size of your requests.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">What’s in the kit</span>
+<h2>Everything you get, in one list</h2>
+<p class="sub">This kit helps you install the same open-source AI agent on each of your machines, with only three engines allowed and a lock against hidden spending. You get everything in the list below. The kit and opencode are free; the ChatGPT subscription and OpenRouter are paid separately, and the local model requires a graphics card.</p>
+<div class="duas">
+<div class="bloco">
+<h3>The main pieces</h3>
+<ul class="lista sim">
+<li><div><strong>Linux installer</strong><span>installs opencode, keeps a copy of your old configuration, sets up the locks, and runs a checkup at the end.</span></div></li>
+<li><div><strong>VPS installer</strong><span>copies the kit to your rented server and installs it there, without carrying any passwords over. It has not yet been tested on a real VPS.</span></div></li>
+<li><div><strong>Windows installer</strong><span>installs the agent and the locked configuration on Windows 10 or 11. It has not yet been tested on a real Windows machine.</span></div></li>
+<li><div><strong>Locked configuration</strong><span>allows just three AI engines and blocks the agent from reading common password and key files. This read block has not yet been tested with a real model.</span></div></li>
+<li><div><strong>Single agent command</strong><span>sends your request to the engine you choose and, by default, refuses OpenRouter and the local model unless you allow them.</span></div></li>
+<li><div><strong>Installation checkup</strong><span>checks the program and the locks, and shows the model for each engine, without sending a request to any of them.</span></div></li>
+<li><div><strong>Single command for Windows</strong><span>repeats the requests, the locks, and the checkup on Windows. It has not yet been tested on a real Windows machine.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>What comes with it</h3>
+<ul class="lista sim">
+<li><div><strong>Kit tests</strong><span>check the configuration, the locks, and the installation without calling any AI model. They require Linux and Python.</span></div></li>
+<li><div><strong>Uncensored models sheet (in Portuguese)</strong><span>shows which models that refuse less fit in the kit, with November 2026 prices and usage precautions.</span></div></li>
+<li><div><strong>Bot connection map</strong><span>shows where the agent fits into INEMA's systems and what to test first. The connection is not ready yet.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

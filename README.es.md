@@ -34,6 +34,34 @@ Quiero tener opencode igual en todas mis máquinas. En esta computadora:
 
 No hay versión en línea: el agente trabaja con los archivos de tu máquina. Para descargarlo manualmente: [kit en ZIP](https://github.com/inematds/opencode-distri/archive/refs/heads/main.zip).
 
+## Cuánto cuesta
+
+La guía, el kit y opencode son gratis. Tú eliges el motor: suscripción de pago de ChatGPT (Plus o Pro), OpenRouter, que cobra por uso, o un modelo en tu computadora, sin cobro por uso. La VPS es opcional y se paga aparte. Revisa los precios en los sitios oficiales.
+
+- **🧠 IA:** La IA que instala el kit contigo gasta el límite de su plan. En el perfil de suscripción, cada pedido al agente gasta el límite de tu ChatGPT.
+- **⚙️ Programa, sin IA:** El instalador, el chequeo y los bloqueos funcionan sin llamar a ninguna IA. El modelo local usa tu máquina y tu energía, sin cobro por uso.
+- **🔌 Servicio externo:** OpenRouter es opcional y puede cobrar por uso. Viene bloqueado: solo funciona con tu clave y tu autorización.
+
+## Qué incluye el kit
+
+Este kit te ayuda a instalar el mismo agente de IA de código abierto en cada una de tus máquinas, con solo tres motores posibles y un bloqueo contra gastos ocultos. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Instalador para Linux](instalar/linux.sh)**: instala opencode, guarda una copia de la configuración anterior, pone los bloqueos y hace un chequeo al final.
+- **[Instalador para VPS](instalar/remoto.sh)**: copia el kit a tu servidor alquilado y lo instala ahí, sin llevar contraseñas. Todavía no se ha probado en una VPS real.
+- **[Instalador para Windows](instalar/windows.ps1)**: instala el agente y la configuración con bloqueos en Windows 10 u 11. Todavía no se ha probado en un Windows real.
+- **[Configuración con bloqueos](config/opencode.jsonc.modelo)**: permite solo tres motores de IA y le prohíbe al agente leer los archivos de contraseñas y claves más comunes. Este bloqueo de lectura todavía no se ha probado con un modelo real.
+- **[Comando único del agente](bin/ocd)**: envía tu pedido al motor elegido y, de fábrica, rechaza OpenRouter y el modelo local sin tu autorización.
+- **[Chequeo de la instalación](bin/ocd)**: revisa el programa y los bloqueos, y muestra el modelo de cada motor, sin enviar pedidos a ninguno de ellos.
+- **[Comando único para Windows](bin/ocd.ps1)**: repite en Windows los pedidos, los bloqueos y el chequeo. Todavía no se ha probado en un Windows real.
+
+**Lo que viene incluido**
+
+- **[Pruebas del kit](testes/rodar.sh)**: revisan la configuración, los bloqueos y la instalación sin llamar a ningún modelo de IA. Necesitan Linux y Python.
+- **[Ficha de modelos sin censura (en portugués)](docs/PROVEDORES-SEM-CENSURA.md)**: muestra qué modelos que rechazan menos pedidos caben en el kit, con precios de noviembre de 2026 y cuidados de uso.
+- **[Mapa de conexión con bots](integracoes/README.md)**: muestra dónde entra el agente en los sistemas de INEMA y qué probar antes. La conexión todavía no está lista.
+
 ---
 
 ## Instalación técnica

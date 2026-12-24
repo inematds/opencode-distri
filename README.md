@@ -34,6 +34,34 @@ Quero ter o opencode igual em todas as minhas máquinas. Neste computador:
 
 Não há versão online: o agente trabalha nos arquivos da sua máquina. Para baixar à mão: [kit em ZIP](https://github.com/inematds/opencode-distri/archive/refs/heads/main.zip).
 
+## Quanto custa
+
+O guia, o kit e o opencode são gratuitos. Você escolhe o motor: assinatura paga do ChatGPT (Plus ou Pro), OpenRouter, que cobra por uso, ou modelo no seu computador, sem cobrança por uso. VPS é opcional e paga à parte. Confira os preços nos sites oficiais.
+
+- **🧠 IA:** A IA que instala o kit com você gasta o limite do plano dela. No perfil assinatura, cada pedido ao agente gasta o limite do seu ChatGPT.
+- **⚙️ Programa, sem IA:** O instalador, o check-up e as travas rodam sem chamar IA. O modelo local usa a sua máquina e a sua energia, sem cobrança por uso.
+- **🔌 Serviço externo:** OpenRouter é opcional e pode cobrar por uso. Vem travado: só roda com a sua chave e a sua liberação.
+
+## O que vem no kit
+
+Este kit serve para instalar o mesmo agente de IA de código aberto em cada máquina sua, com só três motores possíveis e trava contra gasto escondido. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Instalador para Linux](instalar/linux.sh)**: instala o opencode, guarda cópia da configuração antiga, põe as travas e faz um check-up no fim.
+- **[Instalador para VPS](instalar/remoto.sh)**: copia o kit para o seu servidor alugado e instala lá, sem levar senha. Ainda não foi testado numa VPS real.
+- **[Instalador para Windows](instalar/windows.ps1)**: instala o agente e a configuração com travas no Windows 10 ou 11. Ainda não foi testado num Windows real.
+- **[Configuração com travas](config/opencode.jsonc.modelo)**: libera só três motores de IA e proíbe ler arquivos comuns de senha e chave. A proibição ainda não foi testada com modelo real.
+- **[Comando único do agente](bin/ocd)**: envia seu pedido ao motor escolhido e, de fábrica, recusa o OpenRouter e o modelo local sem a sua liberação.
+- **[Check-up da instalação](bin/ocd)**: confere o programa e as travas, e mostra o modelo de cada motor, sem mandar pedido a nenhum deles.
+- **[Comando único para Windows](bin/ocd.ps1)**: repete no Windows os pedidos, as travas e o check-up. Ainda não foi testado num Windows real.
+
+**O que vem junto**
+
+- **[Testes do kit](testes/rodar.sh)**: confere a configuração, as travas e a instalação sem chamar modelo de IA. Precisa de Linux e Python.
+- **[Ficha de modelos sem censura](docs/PROVEDORES-SEM-CENSURA.md)**: mostra quais modelos que recusam menos cabem no kit, com preços de novembro de 2026 e cuidados de uso.
+- **[Mapa de ligação com robôs](integracoes/README.md)**: mostra onde o agente entra nos sistemas do INEMA e o que testar antes. A ligação ainda não está pronta.
+
 ---
 
 ## Instalação técnica

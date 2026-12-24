@@ -29,6 +29,34 @@ I want opencode set up the same way on all my machines. On this computer:
 
 There is no online version: the agent works with files on your machine. To download it manually: [kit ZIP](https://github.com/inematds/opencode-distri/archive/refs/heads/main.zip).
 
+## How much it costs
+
+The guide, the kit, and opencode are free. You choose the engine: a paid ChatGPT subscription (Plus or Pro), OpenRouter, which charges by usage, or a model on your own computer, with no usage charges. A VPS is optional and paid separately. Check the prices on the official websites.
+
+- **🧠 AI:** The AI that installs the kit with you uses up its own plan's limit. In the subscription profile, each request to the agent uses up your ChatGPT limit.
+- **⚙️ Software, no AI:** The installer, the checkup, and the locks run without calling any AI. The local model uses your machine and your electricity, with no usage charges.
+- **🔌 External service:** OpenRouter is optional and may charge by usage. It comes locked: it only runs with your key and your approval.
+
+## What’s in the kit
+
+This kit helps you install the same open-source AI agent on each of your machines, with only three engines allowed and a lock against hidden spending. Here’s what you get:
+
+**The main pieces**
+
+- **[Linux installer](instalar/linux.sh)**: installs opencode, keeps a copy of your old configuration, sets up the locks, and runs a checkup at the end.
+- **[VPS installer](instalar/remoto.sh)**: copies the kit to your rented server and installs it there, without carrying any passwords over. It has not yet been tested on a real VPS.
+- **[Windows installer](instalar/windows.ps1)**: installs the agent and the locked configuration on Windows 10 or 11. It has not yet been tested on a real Windows machine.
+- **[Locked configuration](config/opencode.jsonc.modelo)**: allows just three AI engines and blocks the agent from reading common password and key files. This read block has not yet been tested with a real model.
+- **[Single agent command](bin/ocd)**: sends your request to the engine you choose and, by default, refuses OpenRouter and the local model unless you allow them.
+- **[Installation checkup](bin/ocd)**: checks the program and the locks, and shows the model for each engine, without sending a request to any of them.
+- **[Single command for Windows](bin/ocd.ps1)**: repeats the requests, the locks, and the checkup on Windows. It has not yet been tested on a real Windows machine.
+
+**What comes with it**
+
+- **[Kit tests](testes/rodar.sh)**: check the configuration, the locks, and the installation without calling any AI model. They require Linux and Python.
+- **[Uncensored models sheet (in Portuguese)](docs/PROVEDORES-SEM-CENSURA.md)**: shows which models that refuse less fit in the kit, with November 2026 prices and usage precautions.
+- **[Bot connection map](integracoes/README.md)**: shows where the agent fits into INEMA's systems and what to test first. The connection is not ready yet.
+
 ---
 
 ## Technical installation
